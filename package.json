@@ -1,0 +1,25 @@
+{
+  "name": "swag-labs-ui-tests-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript UI tests for Swag Labs",
+  "author": "Cezar Vaz",
+  "license": "MIT",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@eslint/js": "^9.24.0",
+    "@playwright/test": "^1.55.0",
+    "eslint": "^9.24.0",
+    "globals": "^16.0.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.29.1"
+  }
+}
